@@ -1,10 +1,10 @@
 # Notice
 In order to use Image Generation, a webhost is required to host the images for discord to show them.<br>
 This can be done locally on the server using the plugin [WebServer](https://polymart.org/resource/spigot-webserver-for-minecraft.2351) (which DiscordChat's generation is built to support, and works beautifully on 1.21 still)<br>
-see #Local Image Hosting
+see [Local Image Hosting](https://github.com/Valorless/DiscordChat/wiki/Hosting-&-Image-Generation#local-image-hosting)
 
 Or by using a separate hosting with an upload PHP script.<br>
-see #Remote Image Hosting
+see [Remote Image Hosting](https://github.com/Valorless/DiscordChat/wiki/Hosting-&-Image-Generation#remote-image-hosting)
 
 # Introduction
 DiscordChat can generate and send images of items or inventories to discord, for players to share their items.<br>
@@ -14,7 +14,7 @@ Sharing an item with `[item]` or `[i]`, will generate a simple text image of the
 And sharing an inventory with `[inv]` or `[ender]`, will generate a container with the items in it.
 ![Inventory Example](https://github.com/Valorless/DiscordChat/blob/main/.github/99c77f42-75a7-423b-a49f-13602432c72b.png?raw=true)
 
-Custom textures are supported, see #Custom Item Textures
+Custom textures are supported, see [Custom Item Textures](https://github.com/Valorless/DiscordChat/wiki/Hosting-&-Image-Generation#custom-item-textures)
 
 # Local Image Hosting
 Using the WebServer plugin to set up a "website" on your server, which the plugin can use to show images on Discord.<br>
