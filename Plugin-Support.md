@@ -1,4 +1,4 @@
 DiscordChat supports the following plugins:
-- EssentialsX (for afk events)
-- InteractiveChat
+- EssentialsX (For afk events)
+- InteractiveChat (To share items to discord)
 - PlaceholderAPI
