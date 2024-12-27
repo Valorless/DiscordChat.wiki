@@ -34,7 +34,7 @@ webserver:
 
 # Save images on the server instead of the webserver?
 # If saved locally, change webserver to the server's ip, except upload-url.
-save-locally: false
+save-locally: true
 
 # Location for saving images, if save-locally is true.
 # Will always be saved in the plugin folder of "WebServer".
