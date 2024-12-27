@@ -8,7 +8,7 @@ see [Remote Image Hosting](https://github.com/Valorless/DiscordChat/wiki/Hosting
 
 # Introduction
 DiscordChat can generate and send images of items or inventories to discord, for players to share their items.<br>
-This is typically combined with a plugin like InteractiveChat, as this feature was created for that purpose.
+This is typically combined with a plugin like [InteractiveChat](https://www.spigotmc.org/resources/interactivechat-show-items-inventory-in-chat-custom-chat-keywords-bungee-velocity-support.75870/), as this feature was created for that purpose.
 
 Sharing an item with `[item]` or `[i]`, will generate a simple text image of the item's tooltip.<br>
 And sharing an inventory with `[inv]` or `[ender]`, will generate a container with the items in it.
