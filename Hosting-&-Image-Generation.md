@@ -171,7 +171,8 @@ v3 to fetch all textures in the `minecraft` namespace, and v4 for the rest.
 
 ## Folder Layout
 The scripts will be placed in any folder, which will act as the "root" folder.<br>
-The resourcepack is extracted into a folder in the root called "pack".
+The resourcepack is put into a folder in the root called "pack".<br>
+(Extracted, not zipped)
 
 The root should look something like this:<br>
 ![](https://github.com/Valorless/DiscordChat/blob/main/.github/texture-extraction.png?raw=true)
