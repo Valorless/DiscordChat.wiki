@@ -162,8 +162,8 @@ First, these extractors are not perfect, as I don't really use Python.
 Available Scripts:
 - [Version 1](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract.py)<br>Simple search/extract
 - [Version 2](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract2.py)<br>v1 with added "guessing" and logging.
-- [Version 3](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract3.py)<br>v2 with correct bow/crossbow fetching & image cropping for animations.<br>Requires Pillow
-- [Version 4](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract4.py)<br>v3 with the ability to resolve namespaces other than `minecraft`, but unable to fetch all textures due to something broken.<br>Requires Pillow
+- [Version 3](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract3.py)<br>v2 with correct bow/crossbow fetching & image cropping for animations.<br>Requires Pillow, see [What is Pillow, and how to get.](https://github.com/Valorless/DiscordChat/wiki/Hosting-&-Image-Generation#what-is-pillow-and-how-to-get)
+- [Version 4](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract4.py)<br>v3 with the ability to resolve namespaces other than `minecraft`, but unable to fetch all textures due to something broken.<br>Requires Pillow, see [What is Pillow, and how to get.](https://github.com/Valorless/DiscordChat/wiki/Hosting-&-Image-Generation#what-is-pillow-and-how-to-get)
 
 I recommend to use both v3 and v4 after each other.<br>
 v3 to fetch all textures in the `minecraft` namespace, and v4 for the rest.
