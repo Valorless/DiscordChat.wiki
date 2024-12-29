@@ -175,9 +175,6 @@ The resourcepack is extracted into a folder in the root called "pack".
 The root should look something like this:<br>
 ![](https://github.com/Valorless/DiscordChat/blob/main/.github/texture-extraction.png?raw=true)
 
-### Update Script
-Make sure to edit the scripts to 
-
 ## What is Pillow, and how to get.
 Pillow is a popular Python library for working with images. It's an updated and maintained fork of the older Python Imaging Library (PIL), which is no longer actively developed. Pillow provides tools for image processing, manipulation, and file format conversions.
 
