@@ -155,3 +155,43 @@ Since material IDs change from version to version, some renders may be missing.
 
 Textures are loaded and cached on startup.<br>
 If any textures are missing, an error is thrown is the console, and a file is generated in `../plugins/DiscordChat/` named `missing_resources.txt`.
+
+# Texture Extraction (Python - Optional)
+First, these extractors are not perfect, as I don't really use Python.
+
+Available Scripts:
+- [Version 1](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract.py)<br>Simple search/extract
+- [Version 2](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract2.py)<br>v1 with added "guessing" and logging.
+- [Version 3](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract3.py)<br>v2 with correct bow/crossbow fetching & image cropping for animations.<br>Requires Pillow
+- [Version 4](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract4.py)<br>v3 with the ability to resolve namespaces other than `minecraft`, but unable to fetch all textures due to something broken.<br>Requires Pillow
+
+I recommend to use both v3 and v4 after each other.<br>
+v3 to fetch all textures in the `minecraft` namespace, and v4 for the rest.
+
+## Folder Layout
+The scripts will be placed in any folder, which will act as the "root" folder.<br>
+The resourcepack is extracted into a folder in the root called "pack".
+
+The root should look something like this:<br>
+![](https://github.com/Valorless/DiscordChat/blob/main/.github/texture-extraction.png?raw=true)
+
+### Update Script
+Make sure to edit the scripts to 
+
+## What is Pillow, and how to get.
+Pillow is a popular Python library for working with images. It's an updated and maintained fork of the older Python Imaging Library (PIL), which is no longer actively developed. Pillow provides tools for image processing, manipulation, and file format conversions.
+
+### Installing Pillow
+To install Pillow, you can use Python's package manager "pip". Here's how:
+
+1. Run the following command in the Windows Command Prompt. (Win + R, then type "cmd")
+```cmd
+pip install pillow
+```
+
+2. Verify Pillow was installed successfully.
+```cmd
+python -m pip show pillow
+```
+
+3. Done.
