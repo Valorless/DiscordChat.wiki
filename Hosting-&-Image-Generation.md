@@ -157,7 +157,8 @@ Textures are loaded and cached on startup.<br>
 If any textures are missing, an error is thrown is the console, and a file is generated in `../plugins/DiscordChat/` named `missing_resources.txt`.
 
 # Texture Extraction (Python - Optional)
-First, these extractors are not perfect, as I don't really use Python.
+First, these extractors are not perfect, as I don't really use Python.<br>
+Not everything is extracted, and the "missing_files.txt" log can be slightly misleading.
 
 Available Scripts:
 - [Version 1](https://github.com/Valorless/DiscordChat/blob/main/.github/python/extract.py)<br>Simple search/extract
