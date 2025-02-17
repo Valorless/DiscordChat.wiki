@@ -46,6 +46,8 @@ Players in-game can mute the Discord chat with `/discordchat mute`
 
 ## InteractiveChat
 ### Item/Inventory Sharing
+This feature requires https://github.com/Valorless/DiscordChat/wiki/Hosting-&-Image-Generation
+
 ![](https://i.gyazo.com/b160b329a438d3d2780cf04e5017fc7c.png)
 ![](https://i.gyazo.com/10dc9951dcca83d17d0c583526fe9c81.png)
 
